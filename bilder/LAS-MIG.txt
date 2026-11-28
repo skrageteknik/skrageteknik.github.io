@@ -1,0 +1,8 @@
+Lägg dina foton här med exakt dessa filnamn:
+maskin.jpg  - maskinen (visas under "Om verkstaden")
+fras.jpg    - fräsning pågår
+detalj.jpg  - färdiga frästa detaljer
+ritning.jpg - ritning + färdig detalj
+
+Bilder som saknas ersätts automatiskt av illustrationer.
+Tips: formatet 3:2, under ca 300 KB per bild.
