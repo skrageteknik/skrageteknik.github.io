@@ -74,6 +74,7 @@ input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);borde
 input:focus,textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
 textarea{min-height:120px;resize:vertical}
 .hint{font-weight:400;color:var(--muted);font-size:.82rem}
+.clr{justify-self:start;background:transparent;color:#B91C1C;border:1px solid #B91C1C;border-radius:8px;padding:7px 12px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}.clr:hover{background:rgba(185,28,28,.08)}.clr[hidden]{display:none}
 #msg{font-size:.92rem;color:var(--muted);margin:0}
 footer{background:#020617;color:#94A3B8;padding:26px 0;font-size:.9rem;padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
@@ -126,14 +127,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <p>Du pratar direkt med den som tillverkar dina detaljer – inga krångliga mellanhänder. Låga omkostnader ger konkurrenskraftiga priser, och du får hög noggrannhet och pålitliga leveranstider.</p>
     <ul><li>Avlastning för verkstäder vid orderstoppar</li><li>Personlig kontakt från förfrågan till leverans</li><li>Lokalt i Örnsköldsvik med omnejd</li></ul>
   </div>
-  <figure class="illus"><img src="bilder/maskin.jpg" alt="Vertikal fleroperationsmaskin" loading="lazy" onload="var v=this.nextElementSibling;if(v)v.style.display='none'" onerror="this.style.display='none'"><svg viewBox="0 0 300 220" role="img" aria-label="Illustration av en vertikal fleroperationsmaskin"><rect class="f" x="30" y="190" width="240" height="16"/><rect class="f" x="200" y="30" width="46" height="160"/><rect class="f" x="90" y="36" width="130" height="34"/><rect class="f" x="120" y="70" width="28" height="34"/><path class="s" d="M134 104v26"/><path class="s" d="M128 130h12l-2 8h-8z"/><rect class="f" x="60" y="150" width="150" height="14"/><rect class="f" x="80" y="164" width="110" height="26"/><rect x="112" y="138" width="44" height="12" style="fill:var(--accent);stroke:var(--ink);stroke-width:2"/><text x="34" y="60">Z</text><text x="34" y="180">X · Y</text></svg><figcaption>Vertikal fleroperationsmaskin (illustration)</figcaption></figure>
+  <figure class="illus"><img src="bilder/maskin.jpg" alt="Fräsning i skruvstycke med kylvätska" loading="lazy"><figcaption>Fräsning i skruvstycke</figcaption></figure>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
   <div class="grid">
-    <figure class="illus"><img src="bilder/fras.jpg" alt="Fräsning i aluminium" loading="lazy" onload="var v=this.nextElementSibling;if(v)v.style.display='none'" onerror="this.style.display='none'"><svg viewBox="0 0 300 200" role="img" aria-label="Illustration av en fräs"><path class="f" d="M130 20h40v70h-40z"/><path class="f" d="M136 90h28v90l-14 10-14-10z"/><path class="s" d="M138 100l24 14M138 120l24 14M138 140l24 14M138 160l24 14"/><path class="m" d="M110 20v170M190 20v170"/><text x="196" y="140">Ø</text></svg><figcaption>Verktyg &amp; bearbetning</figcaption></figure>
-    <figure class="illus"><img src="bilder/detalj.jpg" alt="Frästa detaljer" loading="lazy" onload="var v=this.nextElementSibling;if(v)v.style.display='none'" onerror="this.style.display='none'"><svg viewBox="0 0 300 200" role="img" aria-label="Illustration av en frästa platta med hålbild"><rect class="f" x="50" y="40" width="200" height="120" rx="8"/><circle class="s" cx="80" cy="68" r="9"/><circle class="s" cx="220" cy="68" r="9"/><circle class="s" cx="80" cy="132" r="9"/><circle class="s" cx="220" cy="132" r="9"/><rect class="s" x="115" y="84" width="70" height="32" rx="16"/><path class="m" d="M50 176h200M50 170v12M250 170v12"/><text x="135" y="194">fräst platta</text></svg><figcaption>Hålbilder &amp; planfräsning</figcaption></figure>
-    <figure class="illus"><img src="bilder/ritning.jpg" alt="Ritning och detalj" loading="lazy" onload="var v=this.nextElementSibling;if(v)v.style.display='none'" onerror="this.style.display='none'"><svg viewBox="0 0 300 200" role="img" aria-label="Illustration av en teknisk ritning"><rect class="m" x="20" y="16" width="260" height="168"/><path class="f" d="M70 60h110v20h-30v40h30v20H70v-20h30V80H70z"/><path class="s" d="M200 60h60M200 140h60"/><path class="m" d="M240 60v80M236 66l4-6 4 6M236 134l4 6 4-6"/><path class="m" d="M70 160h110"/><text x="108" y="174">120</text><text x="246" y="104">80</text><rect class="m" x="190" y="158" width="90" height="26"/><text x="196" y="175">STEP · DXF · PDF</text></svg><figcaption>Från ritning till detalj</figcaption></figure>
+    <figure class="illus"><img src="bilder/fras.jpg" alt="Pinnfräs som bearbetar en detalj" loading="lazy"><figcaption>Fräsning pågår</figcaption></figure>
+    <figure class="illus"><img src="bilder/detalj.jpg" alt="Frästa detaljer med gängade hål" loading="lazy"><figcaption>Frästa detaljer med gängade hål</figcaption></figure>
+    <figure class="illus"><img src="bilder/verktyg.jpg" alt="Fräshuvuden och verktygshållare" loading="lazy"><figcaption>Verktyg och skär</figcaption></figure>
   </div>
 </div></section>
 
@@ -150,6 +151,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <div class="row"><label>E-post<input type="email" name="epost" required autocomplete="email"></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
     <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Detalj, material, antal, önskad leveranstid …"></textarea></label>
     <label>Ritning / STEP-fil<input type="file" id="fil" name="fil" multiple accept=".step,.stp,.iges,.igs,.dxf,.pdf"><span class="hint">Bifoga STEP, IGES, DXF eller PDF.</span></label>
+    <button type="button" class="clr" id="clr" hidden>Ta bort valda filer</button>
     <button class="btn" type="submit">Skicka offertförfrågan</button>
     <p id="msg"></p>
   </form>
@@ -162,10 +164,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 /* === INSTÄLLNINGAR ===
    Skapa ett formulär på formspree.io (ange skrageteknik@gmail.com), kopiera ID:t
    och klistra in det nedan, t.ex. "xyzabcde". Lämnas det tomt öppnas mejlprogrammet i stället. */
-var FORMSPREE_ID="";
+var FORMSPREE_ID="xeagwawe";
 var TO="skrageteknik@gmail.com";
 document.getElementById("yr").textContent=new Date().getFullYear();
 var f=document.getElementById("f"),msg=document.getElementById("msg");
+var fi=document.getElementById("fil"),clr=document.getElementById("clr");
+function uppd(){var n=fi.files.length;clr.hidden=!n;clr.textContent=n>1?"Ta bort valda filer ("+n+")":"Ta bort vald fil";}
+fi.addEventListener("change",uppd);
+clr.addEventListener("click",function(){fi.value="";uppd();});
+f.addEventListener("reset",function(){setTimeout(uppd,0);});
 f.addEventListener("submit",function(e){
   e.preventDefault();
   var d=new FormData(f);

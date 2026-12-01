@@ -1,0 +1,6 @@
+Bilderna på sidan ligger i den här mappen:
+maskin.jpg  - visas under "Om verkstaden"
+fras.jpg, detalj.jpg, verktyg.jpg - galleriet
+
+Byt ut en bild genom att ladda upp en ny med samma filnamn.
+Tips: formatet 3:2 (t.ex. 1200x800 px), under ca 300 KB per bild.
