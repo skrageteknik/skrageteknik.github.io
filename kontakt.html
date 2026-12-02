@@ -108,13 +108,18 @@
     <p><small>Telefon</small><a href="tel:+46769015125">076-901 51 25</a></p>
     <p><small>E-post</small><a href="mailto:skrageteknik@gmail.com">skrageteknik@gmail.com</a><small>Mejl besvaras löpande.</small></p>
     <p><small>Adress</small>Kavelvägen 11, Örnsköldsvik</p>
+    <p><small>Ritningar och filer</small><a href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp här</a><small>eller mejla dem</small></p>
   </div>
   <form id="f">
     <div class="row"><label>Namn<input name="namn" required autocomplete="name"></label><label>Företag<input name="foretag" autocomplete="organization"></label></div>
     <div class="row"><label>E-post<input type="email" name="epost" required autocomplete="email"></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
     <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Detalj, material, antal, önskad leveranstid …"></textarea></label>
-    <label>Ritning / STEP-fil<input type="file" id="fil" name="fil" multiple accept=".step,.stp,.iges,.igs,.dxf,.pdf"><span class="hint">Bifoga STEP, IGES, DXF eller PDF.</span></label>
-    <button type="button" class="clr" id="clr" hidden>Ta bort valda filer</button>
+    <div class="upl">
+      <b>Ritning eller STEP-fil</b>
+      <a class="btn line" href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp fil (öppnas i nytt fönster)</a>
+      <span class="hint">STEP, IGES, DXF, PDF eller bilder. Ladda upp först och skriv sedan filnamnet nedan, så vet jag vad som hör ihop. Du kan också mejla filerna till skrageteknik@gmail.com.</span>
+    </div>
+    <label>Filnamn eller länk till fil (valfritt)<input name="filer" placeholder="t.ex. fäste_v2.step"></label>
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
     <button class="btn" type="submit">Skicka offertförfrågan</button>
     <p class="hint">Uppgifterna används bara för att besvara din förfrågan.</p>

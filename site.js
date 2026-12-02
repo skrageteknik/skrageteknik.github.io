@@ -6,11 +6,7 @@ var TO="skrageteknik@gmail.com";
 var yr=document.getElementById("yr");if(yr)yr.textContent=new Date().getFullYear();
 var f=document.getElementById("f");
 if(f){
-  var msg=document.getElementById("msg"),fi=document.getElementById("fil"),clr=document.getElementById("clr");
-  function uppd(){var n=fi.files.length;clr.hidden=!n;clr.textContent=n>1?"Ta bort valda filer ("+n+")":"Ta bort vald fil";}
-  fi.addEventListener("change",uppd);
-  clr.addEventListener("click",function(){fi.value="";uppd();});
-  f.addEventListener("reset",function(){setTimeout(uppd,0);});
+  var msg=document.getElementById("msg");
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var d=new FormData(f);
@@ -21,10 +17,8 @@ if(f){
         .catch(function(){msg.textContent="Något gick fel. Mejla gärna direkt till "+TO+" eller ring 076-901 51 25.";});
       return;
     }
-    var fil=fi.files,namn=[];
-    for(var i=0;i<fil.length;i++)namn.push(fil[i].name);
-    var body="Namn: "+d.get("namn")+"\nFöretag: "+d.get("foretag")+"\nE-post: "+d.get("epost")+"\nTelefon: "+d.get("tel")+"\n\n"+d.get("besk")+(namn.length?"\n\nFiler att bifoga: "+namn.join(", "):"");
+    var body="Namn: "+d.get("namn")+"\nFöretag: "+d.get("foretag")+"\nE-post: "+d.get("epost")+"\nTelefon: "+d.get("tel")+"\n\n"+d.get("besk")+(d.get("filer")?"\n\nFiler: "+d.get("filer"):"");
     location.href="mailto:"+TO+"?subject="+encodeURIComponent("Offertförfrågan från "+(d.get("foretag")||d.get("namn")))+"&body="+encodeURIComponent(body);
-    msg.textContent=namn.length?"Ditt mejlprogram öppnas. Glöm inte att bifoga: "+namn.join(", ")+".":"Ditt mejlprogram öppnas med förfrågan ifylld.";
+    msg.textContent="Ditt mejlprogram öppnas med förfrågan ifylld.";
   });
 }

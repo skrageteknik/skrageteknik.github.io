@@ -37,6 +37,8 @@ h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.1;margin:.4em 0 .5em;max-wid
 .btn{display:inline-block;background:var(--btn);color:#fff;padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
 .btn:hover{background:var(--btn-h)}
 .btn.ghost{background:transparent;border:2px solid #475569}
+.btn.line{background:transparent;color:var(--accent-d);border:2px solid var(--accent-d);padding:11px 22px}
+.btn.line:hover{background:rgba(2,132,199,.1)}
 .cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
 
 /* sections */
@@ -105,6 +107,8 @@ textarea{min-height:120px;resize:vertical}
 .clr{justify-self:start;background:transparent;color:#B91C1C;border:1px solid #B91C1C;border-radius:8px;padding:7px 12px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
 .clr:hover{background:rgba(185,28,28,.08)}.clr[hidden]{display:none}
 #msg{font-size:.92rem;color:var(--muted);margin:0}
+.upl{display:grid;gap:8px;justify-items:start}
+.upl b{font-size:.9rem}
 
 /* footer */
 footer{background:#020617;color:#94A3B8;padding:34px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:.92rem}
