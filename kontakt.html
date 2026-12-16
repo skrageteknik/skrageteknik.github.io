@@ -9,6 +9,9 @@
 <link rel="canonical" href="https://skrageteknik.github.io/kontakt.html">
 <meta name="theme-color" content="#1E293B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E293B'/%3E%3Cpath d='M8 22V10h5.5a3.5 3.5 0 0 1 0 7H8m6 0 5 5' fill='none' stroke='%2338BDF8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sv_SE">
@@ -101,30 +104,49 @@
   <details class="mnav"><summary>Meny</summary><nav aria-label="Mobilmeny"><a href="index.html">Start</a><a href="tjanster.html">Tjänster</a><a href="material-och-kapacitet.html">Material &amp; kapacitet</a><a href="om-verkstaden.html">Om verkstaden</a><a href="vanliga-fragor.html">Vanliga frågor</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav></details></div>
 </div></header>
 <main id="main">
-<section class="phead"><div class="wrap"><div class="eyebrow">Kontakt</div><h1>Kontakt &amp; offertförfrågan</h1><p>Beskriv jobbet kort så återkommer jag med pris och leveranstid.</p></div></section>
+<section class="phead"><div class="wrap"><div class="eyebrow">Kontakt</div><h1>Kontakt &amp; offertförfrågan</h1><p>Ställ en fråga eller begär offert på ett konkret jobb. Jag återkommer så snart jag kan.</p></div></section>
 <section><div class="wrap contact">
-  <div class="ci">
-    <h2>Kontaktuppgifter</h2>
-    <p><small>Telefon</small><a href="tel:+46769015125">076-901 51 25</a></p>
-    <p><small>E-post</small><a href="mailto:skrageteknik@gmail.com">skrageteknik@gmail.com</a><small>Mejl besvaras löpande.</small></p>
-    <p><small>Adress</small>Kavelvägen 11, Örnsköldsvik</p>
-    <p><small>Ritningar och filer</small><a href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp här</a><small>eller mejla dem</small></p>
-  </div>
-  <form id="f">
-    <div class="row"><label>Namn<input name="namn" required autocomplete="name"></label><label>Företag<input name="foretag" autocomplete="organization"></label></div>
-    <div class="row"><label>E-post<input type="email" name="epost" required autocomplete="email"></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
-    <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Detalj, material, antal, önskad leveranstid …"></textarea></label>
-    <div class="upl">
-      <b>Ritning eller STEP-fil</b>
-      <a class="btn line" href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp fil (öppnas i nytt fönster)</a>
-      <span class="hint">STEP, IGES, DXF, PDF eller bilder. Ladda upp först och skriv sedan filnamnet nedan, så vet jag vad som hör ihop. Du kan också mejla filerna till skrageteknik@gmail.com.</span>
+  <div class="box" id="fraga">
+    <h2>Kontakt och frågor</h2>
+    <p>Har du en fråga eller vill höra av dig? Skriv här, mejla eller ring.</p>
+    <div class="ci">
+      <p><small>Telefon</small><a href="tel:+46769015125">076-901 51 25</a></p>
+      <p><small>E-post</small><a href="mailto:skrageteknik@gmail.com">skrageteknik@gmail.com</a></p>
+      <p><small>Adress</small>Kavelvägen 11, Örnsköldsvik</p>
     </div>
-    <label>Filnamn eller länk till fil (valfritt)<input name="filer" placeholder="t.ex. fäste_v2.step"></label>
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-    <button class="btn" type="submit">Skicka offertförfrågan</button>
-    <p class="hint">Uppgifterna används bara för att besvara din förfrågan.</p>
-    <p id="msg" role="status"></p>
-  </form>
+    <form id="q" class="ff" data-sub="Fråga från hemsidan" data-ok="Tack! Ditt meddelande är skickat. Jag återkommer så snart jag kan.">
+      <div class="row"><label>Namn<input name="namn" required autocomplete="name"></label><label>E-post<input type="email" name="epost" required autocomplete="email"></label></div>
+      <label>Meddelande<textarea name="meddelande" required placeholder="Vad vill du fråga om?"></textarea></label>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <input type="hidden" name="_subject" value="Fråga från hemsidan">
+      <button class="btn" type="submit">Skicka meddelande</button>
+      <p class="hint">Uppgifterna används bara för att besvara din fråga.</p>
+      <p class="msg" role="status"></p>
+    </form>
+  </div>
+  <div class="box" id="offert">
+    <h2>Offertförfrågan</h2>
+    <p>För ett konkret jobb. Berätta om detaljen så återkommer jag med pris.</p>
+    <form id="f" class="ff" data-sub="Offertförfrågan från" data-ok="Tack! Din förfrågan är skickad. Jag återkommer så snart jag kan.">
+      <div class="row"><label>Namn<input name="namn" required autocomplete="name"></label><label>Företag<input name="foretag" autocomplete="organization"></label></div>
+      <div class="row"><label>E-post<input type="email" name="epost" required autocomplete="email"></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
+      <div class="row"><label>Material<select name="material" required><option value="">Välj material</option><option>Aluminium</option><option>Konstruktionsstål</option><option>Rostfritt</option><option>Mässing</option><option>Plast</option><option>Vet inte</option></select></label><label>Antal<input type="number" name="antal" min="1" step="1" required inputmode="numeric" placeholder="t.ex. 10"></label></div>
+      <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Vad ska tillverkas och vad ska den användas till? Annat jag bör veta …"></textarea></label>
+      <div class="row"><label>Toleranskrav<select name="tolerans"><option>Inga särskilda krav</option><option>Toleranser finns på ritningen</option><option>Vet inte</option></select></label><label>Ytbehandling (valfritt)<input name="ytbehandling" placeholder="t.ex. anodisering, lackering"></label></div>
+      <label>Önskad leverans (valfritt)<input name="onskad_lev" placeholder="t.ex. vecka 5 eller så fort som möjligt"></label>
+      <div class="upl">
+        <b>Ritning eller STEP-fil</b>
+        <a class="btn line" href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp fil (öppnas i nytt fönster)</a>
+        <span class="hint">STEP, IGES, DXF, PDF eller bilder. Ladda upp först och skriv sedan filnamnet nedan, så vet jag vad som hör ihop. Du kan också mejla filerna till skrageteknik@gmail.com.</span>
+      </div>
+      <label>Filnamn eller länk till fil (valfritt)<input name="filer" placeholder="t.ex. fäste_v2.step"></label>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <input type="hidden" name="_subject" value="Offertförfrågan från hemsidan">
+      <button class="btn" type="submit">Skicka offertförfrågan</button>
+      <p class="hint">Uppgifterna används bara för att besvara din förfrågan.</p>
+      <p class="msg" role="status"></p>
+    </form>
+  </div>
 </div></section>
 </main>
 <footer><div class="wrap">
