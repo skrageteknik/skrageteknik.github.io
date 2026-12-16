@@ -100,7 +100,7 @@ form{background:var(--card);border:1px solid var(--line);border-radius:14px;padd
 .row{display:grid;gap:14px}
 @media(min-width:600px){.row{grid-template-columns:1fr 1fr}}
 label{font-weight:600;font-size:.9rem;display:grid;gap:5px;color:var(--ink)}
-input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
 input:focus,textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
 textarea{min-height:120px;resize:vertical}
 .hint{font-weight:400;color:var(--muted);font-size:.82rem}

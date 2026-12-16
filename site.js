@@ -10,6 +10,7 @@ if(f){
   f.addEventListener("submit",function(e){
     e.preventDefault();
     var d=new FormData(f);
+    if(FORMSPREE_ID)d.append("_replyto",d.get("epost"));
     if(FORMSPREE_ID){
       msg.textContent="Skickar …";
       fetch("https://formspree.io/f/"+FORMSPREE_ID,{method:"POST",body:d,headers:{Accept:"application/json"}})
@@ -17,7 +18,7 @@ if(f){
         .catch(function(){msg.textContent="Något gick fel. Mejla gärna direkt till "+TO+" eller ring 076-901 51 25.";});
       return;
     }
-    var body="Namn: "+d.get("namn")+"\nFöretag: "+d.get("foretag")+"\nE-post: "+d.get("epost")+"\nTelefon: "+d.get("tel")+"\n\n"+d.get("besk")+(d.get("filer")?"\n\nFiler: "+d.get("filer"):"");
+    var body="Namn: "+d.get("namn")+"\nFöretag: "+d.get("foretag")+"\nE-post: "+d.get("epost")+"\nTelefon: "+d.get("tel")+"\n\n"+d.get("besk")+"\n\nMaterial: "+d.get("material")+"\nAntal: "+d.get("antal")+"\nToleranskrav: "+d.get("tolerans")+(d.get("ytbehandling")?"\nYtbehandling: "+d.get("ytbehandling"):"")+(d.get("onskad_lev")?"\nÖnskad leverans: "+d.get("onskad_lev"):"")+(d.get("filer")?"\nFiler: "+d.get("filer"):"");
     location.href="mailto:"+TO+"?subject="+encodeURIComponent("Offertförfrågan från "+(d.get("foretag")||d.get("namn")))+"&body="+encodeURIComponent(body);
     msg.textContent="Ditt mejlprogram öppnas med förfrågan ifylld.";
   });

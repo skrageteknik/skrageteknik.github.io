@@ -113,7 +113,10 @@
   <form id="f">
     <div class="row"><label>Namn<input name="namn" required autocomplete="name"></label><label>Företag<input name="foretag" autocomplete="organization"></label></div>
     <div class="row"><label>E-post<input type="email" name="epost" required autocomplete="email"></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
-    <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Detalj, material, antal, önskad leveranstid …"></textarea></label>
+    <div class="row"><label>Material<select name="material" required><option value="">Välj material</option><option>Aluminium</option><option>Konstruktionsstål</option><option>Rostfritt</option><option>Mässing</option><option>Plast</option><option>Vet inte</option></select></label><label>Antal<input type="number" name="antal" min="1" step="1" required inputmode="numeric" placeholder="t.ex. 10"></label></div>
+    <label>Kort beskrivning av jobbet<textarea name="besk" required placeholder="Vad ska tillverkas och vad ska den användas till? Annat jag bör veta …"></textarea></label>
+    <div class="row"><label>Toleranskrav<select name="tolerans"><option>Inga särskilda krav</option><option>Toleranser finns på ritningen</option><option>Vet inte</option></select></label><label>Ytbehandling (valfritt)<input name="ytbehandling" placeholder="t.ex. anodisering, lackering"></label></div>
+    <label>Önskad leverans (valfritt)<input name="onskad_lev" placeholder="t.ex. vecka 5 eller så fort som möjligt"></label>
     <div class="upl">
       <b>Ritning eller STEP-fil</b>
       <a class="btn line" href="https://www.dropbox.com/request/4parnq2bmwtlng84rfp2" target="_blank" rel="noopener">Ladda upp fil (öppnas i nytt fönster)</a>
@@ -121,6 +124,7 @@
     </div>
     <label>Filnamn eller länk till fil (valfritt)<input name="filer" placeholder="t.ex. fäste_v2.step"></label>
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+    <input type="hidden" name="_subject" value="Offertförfrågan från hemsidan">
     <button class="btn" type="submit">Skicka offertförfrågan</button>
     <p class="hint">Uppgifterna används bara för att besvara din förfrågan.</p>
     <p id="msg" role="status"></p>
